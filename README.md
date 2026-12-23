@@ -50,11 +50,7 @@ b.Legitimate
 
 # Steps
 
-1.Clone the repository
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd AI-Email-Phishing-Detection
-
-2.Create a virtual environment
+1..Create a virtual environment
 python3 -m venv venv
 source venv/bin/activate
 
