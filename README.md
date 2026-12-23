@@ -67,9 +67,15 @@ python3 phishing_detection.py
 
 # Key Learning Outcomes
 1.Understanding phishing email characteristics.
+
 2.Applying EDA to cybersecurity datasets.
+
 3.Learning text preprocessing and TF-IDF feature extraction.
+
 4.Understanding supervised machine learning.
+
 5.Implementing Logistic Regression for binary classification.
+
 6.Evaluating machine learning models using classification metrics.
+
 7.Working with Python and security-related data in Kali Linux.
