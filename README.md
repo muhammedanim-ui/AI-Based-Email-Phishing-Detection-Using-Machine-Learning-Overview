@@ -6,22 +6,36 @@ This project implements a machine learning-based email phishing detection system
 # Objectives
 
 1.Understand patterns and characteristics of phishing emails.
+
 2.Perform Exploratory Data Analysis (EDA) to identify trends in the dataset.
+
 3.Preprocess and clean email text data.
+
 4.Extract meaningful features using TF-IDF vectorisation.
+
 5.Train a Logistic Regression classification model.
+
 6.Evaluate model performance using classification metrics.
+
 7.Predict whether new email messages are phishing or legitimate.
 
 # Technologies Used
 1.Kali Linux: Development and testing environment.
+
 2.Python: Main programming language.
+
 3.Pandas: Data manipulation and analysis.
+
 4.NumPy: Numerical operations.
+
 5.Matplotlib: Data visualisation.
-6.Seaborn: Statistical visualisation.
+
+6.Seaborn: Statistical visualisation
+.
 7.Scikit-learn: Machine learning and model evaluation.
+
 8.TF-IDF: Text feature extraction.
+
 9.Logistic Regression: Binary classification algorithm.
 
 # Project Workflow
@@ -46,20 +60,6 @@ b.Legitimate
 
 3.Development Environment-The project was developed and executed in a Kali Linux home lab using the Linux terminal and Python scripts.
 
-4.Installation and Execution
-
-# Steps
-
-1..Create a virtual environment
-python3 -m venv venv
-source venv/bin/activate
-
-3.Install dependencies
-pip install -r requirements.txt
-
-4.Run the project
-python3 eda.py
-python3 phishing_detection.py
 
 # Key Learning Outcomes
 1.Understanding phishing email characteristics.
