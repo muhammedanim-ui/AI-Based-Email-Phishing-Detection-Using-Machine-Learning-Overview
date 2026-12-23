@@ -3,7 +3,7 @@ Overview
 
 This project implements a machine learning-based email phishing detection system using Python and Logistic Regression.The objective is to identify potentially malicious phishing emails by analysing email text and classifying messages as either Phishing or Legitimate (Safe).The project follows a machine learning workflow, starting with Exploratory Data Analysis (EDA), followed by data preprocessing, feature extraction, model training, and evaluation.
 
-#Objectives
+# Objectives
 
 1.Understand patterns and characteristics of phishing emails.
 2.Perform Exploratory Data Analysis (EDA) to identify trends in the dataset.
@@ -13,7 +13,7 @@ This project implements a machine learning-based email phishing detection system
 6.Evaluate model performance using classification metrics.
 7.Predict whether new email messages are phishing or legitimate.
 
-#Technologies Used
+# Technologies Used
 1.Kali Linux: Development and testing environment.
 2.Python: Main programming language.
 3.Pandas: Data manipulation and analysis.
@@ -24,7 +24,7 @@ This project implements a machine learning-based email phishing detection system
 8.TF-IDF: Text feature extraction.
 9.Logistic Regression: Binary classification algorithm.
 
-#Project Workflow
+# Project Workflow
 
 1. Data Collection-Loaded a labelled email dataset containing phishing and legitimate email samples.
 2. Exploratory Data Analysis (EDA)-Analysed the dataset to understand its structure, identify patterns and examine the distribution of phishing and legitimate emails.
@@ -34,7 +34,7 @@ This project implements a machine learning-based email phishing detection system
 6. Model Evaluation-Evaluated the model using accuracy, precision, recall, F1-score and a confusion matrix.
 7. Email Classification-Used the trained model to predict whether an email message is phishing or legitimate.
 
-#Machine Learning Approach
+# Machine Learning Approach
 
 1.Logistic Regression-A supervised machine learning algorithm used to classify email messages into two categories:
 
@@ -46,7 +46,9 @@ b.Legitimate
 
 3.Development Environment-The project was developed and executed in a Kali Linux home lab using the Linux terminal and Python scripts.
 
-#Installation and Execution
+4.Installation and Execution
+
+# Steps
 
 1.Clone the repository
 git clone YOUR_GITHUB_REPOSITORY_URL
@@ -63,7 +65,7 @@ pip install -r requirements.txt
 python3 eda.py
 python3 phishing_detection.py
 
-#Key Learning Outcomes
+# Key Learning Outcomes
 1.Understanding phishing email characteristics.
 2.Applying EDA to cybersecurity datasets.
 3.Learning text preprocessing and TF-IDF feature extraction.
